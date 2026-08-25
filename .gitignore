@@ -1,0 +1,4 @@
+node_modules/
+.env
+icp.config.json
+output/

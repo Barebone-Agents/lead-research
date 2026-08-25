@@ -1,0 +1,31 @@
+{
+  "name": "lead-research",
+  "version": "0.1.0",
+  "description": "Pluggable lead-research pipeline: Exa search over first-person pain statements, per source (Reddit/X/maker/LinkedIn), deduped.",
+  "type": "module",
+  "bin": {
+    "lead-research": "./bin/cli.js"
+  },
+  "main": "src/run.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "exa",
+    "leads",
+    "research"
+  ],
+  "license": "MIT"
+}
